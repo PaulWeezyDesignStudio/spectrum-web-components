@@ -241,10 +241,14 @@ export class DialogWrapper extends FocusVisiblePolyfillMixin(SpectrumElement) {
     }
 
     protected updated(changes: PropertyValues<this>): void {
-        if (changes.has('open') && this.open) {
-            this.dialog.updateComplete.then(() => {
-                this.dialog.shouldManageTabOrderForScrolling();
-            });
+        if (changes.has('open')) {
+            if (this.open) {
+                this.dialog.updateComplete.then(() => {
+                    this.dialog.shouldManageTabOrderForScrolling();
+                });
+            } else {
+                this.tabIndex = 0;
+            }
         }
     }
 }

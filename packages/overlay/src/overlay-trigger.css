@@ -11,7 +11,7 @@ governing permissions and limitations under the License.
 */
 
 #trigger {
-    display: contents;
+    display: inline-flex;
 }
 
 :host([disabled]) #trigger {
