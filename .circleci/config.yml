@@ -8,7 +8,7 @@ executors:
 parameters:
     current_golden_images_hash:
         type: string
-        default: a7d81dff59046be06c3e52014972c25f5add1d2a
+        default: ac621859c7ee9e241ffed6f0a596528076c478eb
 commands:
     downstream:
         steps:
