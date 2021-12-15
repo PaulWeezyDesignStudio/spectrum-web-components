@@ -80,6 +80,9 @@ export class ActionButton extends SizedMixin(ButtonBase) {
     @property({ type: Boolean, reflect: true })
     public toggles = false;
 
+    @property({ reflect: true })
+    public variant?: 'white' | 'black';
+
     @property({ type: String })
     public get value(): string {
         return this._value || this.itemText;

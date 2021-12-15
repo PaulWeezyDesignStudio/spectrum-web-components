@@ -72,9 +72,9 @@
         "@spectrum-web-components/base": "^0.5.1"
     },
     "devDependencies": {
-        "@spectrum-css/commons": "^3.0.3",
-        "@spectrum-css/typography": "^4.0.7",
-        "@spectrum-css/vars": "^4.3.1"
+        "@spectrum-css/commons": "latest",
+        "@spectrum-css/typography": "latest",
+        "@spectrum-css/vars": "latest"
     },
     "customElements": "custom-elements.json",
     "sideEffects": [

@@ -50,6 +50,20 @@ const config = {
                 },
                 {
                     type: 'enum',
+                    name: 'variant',
+                    values: [
+                        {
+                            name: 'white',
+                            selector: '.spectrum-ActionButton--staticWhite',
+                        },
+                        {
+                            name: 'black',
+                            selector: '.spectrum-ActionButton--staticBlack',
+                        },
+                    ],
+                },
+                {
+                    type: 'enum',
                     name: 'size',
                     values: [
                         {
