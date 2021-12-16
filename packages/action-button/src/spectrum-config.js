@@ -30,6 +30,11 @@ const config = {
                 },
                 {
                     type: 'boolean',
+                    selector: ':disabled',
+                    name: 'disabled',
+                },
+                {
+                    type: 'boolean',
                     name: 'selected',
                     selector: '.is-selected',
                 },
@@ -91,6 +96,10 @@ const config = {
                     name: 'hold-affordance',
                     selector: '.spectrum-ActionButton-hold',
                 },
+                {
+                    name: 'hold-affordance',
+                    selector: '.spectrum-ActionButton-holdIcon',
+                },
             ],
             slots: [
                 {
@@ -114,6 +123,12 @@ const config = {
                     replacement:
                         ":host([dir=rtl]) slot:not([icon-only])::slotted([slot='icon']), :host([dir=rtl]) slot:not([icon-only]) sp-icon",
                     selector: /\:host\(\[dir=rtl\]\) \.spectrum-Icon$/,
+                },
+                {
+                    replacement:
+                        ':host([size][variant="black"][disabled][selected])',
+                    selector:
+                        '.spectrum-ActionButton.spectrum-ActionButton--staticBlack:disabled.is-selected',
                 },
             ],
         },

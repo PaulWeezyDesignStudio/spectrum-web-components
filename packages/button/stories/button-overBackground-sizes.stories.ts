@@ -16,7 +16,7 @@ import { args, argTypes } from './index.js';
 export default {
     component: 'sp-button',
     title: 'Button/Over Background/Sizes',
-    decorators: [makeOverBackground],
+    decorators: [makeOverBackground()],
     args: {
         ...args,
         variant: 'overBackground',
